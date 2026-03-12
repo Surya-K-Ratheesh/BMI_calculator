@@ -45,5 +45,5 @@ An elegant, feature-rich desktop application built with Python and Tkinter. This
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yourusername/bmi-calculator-tracker.git](https://github.com/yourusername/bmi-calculator-tracker.git)
+   git clone [https://github.com/Surya-K-Ratheesh/bmi-calculator-tracker.git](https://github.com/Surya-K-Ratheesh/bmi-calculator-tracker.git)
    cd bmi-calculator-tracker
